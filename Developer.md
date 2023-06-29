@@ -1,5 +1,3 @@
-# Developer documentation
-
 ## Register a new DataType in the application
 
 ### SourceStreamType and DataType
@@ -14,4 +12,40 @@ We need to map it.
 
 ### Map SourceStreamType with DataType
 
-...
+Firstly, you have to reproduce the DataType you want (matching at least the SourceStreamType attributes).
+
+```cs
+[System.Serializable]
+public class PlayersData
+{
+    public PositionData position;
+    public RotationData rotation;
+    public bool vad;
+    public JVAData jvaEvent;
+
+    // This getter is an example of a custom field
+    public RotationData Rotation
+    {
+        get { return this.rotation; }
+    }
+
+    public PlayersData(PositionData pos, RotationData rot, bool v, JVAData jva)
+    {
+        position = pos;
+        rotation = rot;
+        vad = v;
+        jvaEvent = jva;
+    }
+}
+```
+
+There are 2 ways to perform a mapping. 
+
+#### First method (automatic)
+The first one is automatically made by PsiStudio, you have nothing to do. If it's not working you can try the second method.
+
+#### Second method (manual)
+The second is to add manually in the PluginMap.cs file.
+
+
+
