@@ -84,21 +84,11 @@ Any visualization widget comes with at least 3 files, any with its own importanc
 
 ### About the [visualization object](https://github.com/clemg/psi/blob/feature/playersdata-display/Sources/Visualization/Microsoft.Psi.Visualization.Windows/VisualizationObjects/PlayersDataVisualizationObject.cs)
 
+### About the [visualization object view](https://github.com/clemg/psi/blob/feature/playersdata-display/Sources/Visualization/Microsoft.Psi.Visualization.Windows/Views/Visuals2D/PlayersDataVisualizationObjectView.xaml.cs)
 
-
-## Create a custom VisualizerPanel
-
-### Create the VisualizationObjectView (WPF)
-
-### Create the VisualizationObject
-
-## How it's working 
-
-### DataTemplate
+### About the [wpf widget](https://github.com/clemg/psi/blob/feature/playersdata-display/Sources/Visualization/Microsoft.Psi.Visualization.Windows/Views/Visuals2D/PlayersDataVisualizationObjectView.xaml)
 
 ### OnPropertyChange
-
-### Bind Object data to View
 
 ### DataMember / IgnoreDataMember
 
