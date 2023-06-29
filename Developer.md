@@ -45,7 +45,15 @@ There are 2 ways to perform a mapping.
 The first one is automatically made by PsiStudio, you have nothing to do. If it's not working you can try the second method.
 
 #### Second method (manual)
-The second is to add manually in the PluginMap.cs file.
+The second is to add manually in the /PluginMap.cs file.
+Inside the `Initialize()` method, add the followed line with your parameters (at the end of the method before `this.IsInitialized = true`)
 
+```cs
+this.additionalTypeMappings.Add("<SourceStreamType>, <SourceStreamProjetName>, Version=<SourceStremProjectVersion>, Culture=neutral, PublicKeyToken=null]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089", typeof(<YourDataType>));
 
+// Example for a List of PlayersData
+this.additionalTypeMappings.Add("System.Collections.Generic.List`1[[DataAnalysis.PlayersData, SynchroSession, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089", typeof(List<PlayersData>));
+```
 
+> `System.Collections.Generic.List`1[[` for List
+> `DataAnalysis.PlayersData` `PlayersData` type inside the namespace `DataAnalysis` (SourceStream)
