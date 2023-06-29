@@ -1,4 +1,4 @@
-Developer documentation
+# Developer documentation
 
 ## Register a new DataType in the application
 
