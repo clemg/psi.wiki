@@ -55,5 +55,5 @@ this.additionalTypeMappings.Add("<SourceStreamType>, <SourceStreamProjetName>, V
 this.additionalTypeMappings.Add("System.Collections.Generic.List`1[[DataAnalysis.PlayersData, SynchroSession, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089", typeof(List<PlayersData>));
 ```
 
-> `System.Collections.Generic.List\`1[[` for List.<br>
+> `System.Collections.Generic.List``1[[` for List.<br>
 > `DataAnalysis.PlayersData` `PlayersData` type inside the namespace `DataAnalysis` (SourceStream)
