@@ -1,1 +1,2 @@
-Welcome to the clemg/psi wiki!
+[Developer Doccumentation](https://github.com/clemg/psi/wiki/Developer#register-a-new-datatype-in-the-application)
+[Usage Doccumentation](https://github.com/clemg/psi/wiki/Developer#register-a-new-datatype-in-the-application)
