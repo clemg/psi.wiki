@@ -57,3 +57,21 @@ this.additionalTypeMappings.Add("System.Collections.Generic.List`1[[DataAnalysis
 
 > `System.Collections.Generic.List`: Describer for List. <br>
 > `DataAnalysis.PlayersData`: `PlayersData` type inside the namespace `DataAnalysis` (SourceStream)
+
+## Create a custom VisualizerPanel
+
+### Create the VisualizationObjectView (WPF)
+
+### Create the VisualizationObject
+
+## How it's working 
+
+### DataTemplate
+
+### OnPropertyChange
+
+### DataMember / IgnoreDataMember
+
+
+
+
