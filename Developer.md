@@ -70,6 +70,8 @@ this.additionalTypeMappings.Add("System.Collections.Generic.List`1[[DataAnalysis
 
 ### OnPropertyChange
 
+### Bind Object data to View
+
 ### DataMember / IgnoreDataMember
 
 
