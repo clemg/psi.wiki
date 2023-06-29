@@ -1,2 +1,2 @@
-[Developer Doccumentation](https://github.com/clemg/psi/wiki/Developer#register-a-new-datatype-in-the-application)
-[Usage Doccumentation](https://github.com/clemg/psi/wiki/Developer#register-a-new-datatype-in-the-application)
+* [Developer Doccumentation](https://github.com/clemg/psi/wiki/Developer#register-a-new-datatype-in-the-application)
+* [Usage Doccumentation](https://github.com/clemg/psi/wiki/Developer#register-a-new-datatype-in-the-application)
