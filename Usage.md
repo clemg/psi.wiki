@@ -11,7 +11,5 @@ Once PsiStudio is started, look for the gear icon in the top menu bar. Clicking 
 
 Inside your Psi Studio source folder, replace the Microsoft.Psi.Visualization.Windows.dll file under `psi\Sources\Visualization\Microsoft.Psi.Visualization.Windows\bin\{Debug|Release|Distribution}\net472\Microsoft.Psi.Visualization.Windows.dll`
 
-Find the "Additional Assemblies" menu and add a new line containing the full path to the downloaded .dll file.
-
 ## Step 4.
 Save the settings and restart Psi Studio
