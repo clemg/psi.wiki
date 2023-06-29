@@ -9,8 +9,8 @@ Developer documentation
 SourceStreamType is the registered type in the Dataset, but this type is not directly mapped to a Type inside PsiStudio.
 We need to map it.
 
-#### Troubleshoot :
-If you see the SourceStreamType and an "object" type inside DataType, it's probably due to a bad mapping, and PsiStudio don't recognize it.
+#### Troubleshoots
+- If you see the SourceStreamType and an "object" type inside DataType, it's probably due to a bad mapping, and PsiStudio don't recognize it.
 
 ### Map SourceStreamType with DataType
 
